@@ -1,1 +1,1 @@
-Welcome to the Study wiki!
+足掻いていこう
