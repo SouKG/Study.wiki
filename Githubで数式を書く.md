@@ -2,7 +2,7 @@
   * こんなリンクを見つかった  
     > https://tex-image-link-generator.herokuapp.com/  
 
-    * latex文を入れ（ダークモードであれば文字を白と指定する`\color{white}`）   
+    * LaTeX文を入れ（ダークモードであれば文字を白と指定する`\color{white}`）   
       ``` 
       \color{white}\begin{align*}
       R(g) &= \frac{1}{n} \sum_{i=1}^{n} \ell(y_i,g(x_i))\\
