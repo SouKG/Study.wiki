@@ -31,5 +31,4 @@
             else :
                 search_key[nums[i]] = i 
   ```
-
-# HashMapを見よう
+ヒント：HashMap
