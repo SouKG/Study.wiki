@@ -32,3 +32,6 @@
                 search_key[nums[i]] = i 
   ```
 ヒント：HashMap
+
+# メモ（手こずった問題）
+* #1603 Design Parking System
