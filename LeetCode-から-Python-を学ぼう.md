@@ -2,6 +2,25 @@
 # 前言  
   Pythonを忘れないようにLeetCodeを続けようと思いつつ，問題を解く際に果たして調べた方がいいのか，それとも俺の貧弱な知識で解いた方がいいのかが分からないので，バランスを取れるように．（自主的に問題を解決するかそれとも知識を取りに行くか．．．話が深い！）  
   一応現在は自力で解いて見て，あんまり腑に落ちないだったら調べようとする．
+# 20211129 
+## 文字列を逆順にする  
+   調べたところ，現在Pythonが持っている関数の中，逆順にできるのはリストだけなので，  
+   文字列を逆順にする際には，まずリストに変換してから，逆順にし，また文字列に戻せばいい．
+## 例  
+Example 1:
+```
+Input: s = "Let's take LeetCode contest"
+Output: "s'teL ekat edoCteeL tsetnoc"
+```
+Answer:
+```
+class Solution:
+    def reverseWords(self, s: str) -> str:
+        a = s.split(' ')
+        for i in range(len(a)):
+            a[i] = ''.join(reversed(list(a[i])))
+        return ' '.join(a)
+```
 # 1309. Decrypt String from Alphabet to Integer Mapping  
 ## 問題解説  
    要は26個のアルファベットの前九個`'a'~'i'`は`'1'~'9'`と書く，  
