@@ -14,6 +14,11 @@ for a,b,c,d in combinations(nums,4):
     if a+b+c==d: ans +=1
 ```  
 面白そう，いつ使えるようになりたい．
+深掘りしてみたら，
+```
+for indices in permutations(range(n), r):
+```  
+こんなコードもあったな。。。
 # 20220307  
 ## リストのソートにキーを指定する．  
 ```
